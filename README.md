@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi, Lily. I made a website in my Designing Software for the Web class, which checked out a JSON file including a bunch of music data where I analyzed certain aspects about the artists and songs including tempo, genre, release year, and more. "Follow the Fun."
+
 
 <!--
 **lilianaaaguilar/lilianaaaguilar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
